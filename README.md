@@ -150,6 +150,7 @@ Maintained by Daniel Marlin. Pull requests welcome.
 - B · [WhaleWisdom](https://whalewisdom.com/). 13F tracking and historical holdings.
 - B · [Google Trends](https://trends.google.com/trends/). Free data on relative search interest.
 - B · [NBER business cycle dating](https://www.nber.org/research/business-cycle-dating). U.S. recession and expansion dates for checking cycle exposure.
+- B · [AI K-Stock Data](https://aikstockdata.com/en). Free Korean listed-company data (KOSPI, KOSDAQ, KONEX): T+1 settled closing prices, DART filings with receipt times and quarterly and provisional earnings, as JSON/CSV and a keyless remote MCP server.
 
 ## Communities
 
